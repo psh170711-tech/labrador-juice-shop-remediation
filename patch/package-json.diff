@@ -1,0 +1,15 @@
+122c122
+<     "jsonwebtoken": "0.4.0",
+---
+>     "jsonwebtoken": "^9.0.2",
+146c146,147
+<     "zod": "^4.4.3"
+---
+>     "zod": "^4.4.3",
+>     "jws": "0.2.6"
+215a217,221
+>   },
+>   "overrides": {
+>     "express-jwt": {
+>       "jsonwebtoken": "^9.0.2"
+>     }

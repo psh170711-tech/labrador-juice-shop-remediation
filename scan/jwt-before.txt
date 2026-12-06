@@ -1,0 +1,5 @@
+410:│ juice-shop/node_modules/express-jwt/node_modules/jsonwebtoken/package.json       │ node-pkg │        5        │
+598:│ juice-shop/node_modules/jsonwebtoken/package.json                                │ node-pkg │        5        │
+604:│ juice-shop/node_modules/jws/package.json                                         │ node-pkg │        2        │
+1548:│ jsonwebtoken (package.json)      │ CVE-2015-9235       │ CRITICAL │          │ 0.1.0             │ 4.2.2                        │ nodejs-jsonwebtoken: verification step bypass with an        │
+1584:│ jws (package.json)               │ CVE-2016-1000223    │ HIGH     │          │ 0.2.6             │ >=3.0.0                      │ Forgeable Public/Private Tokens                              │

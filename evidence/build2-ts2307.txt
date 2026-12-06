@@ -1,0 +1,2 @@
+108:[0mcypress.config.ts(1,30): error TS2307: Cannot find module 'cypress' or its corresponding type declarations.
+111:cypress.config.ts(7,72): error TS2307: Cannot find module './test/api/helpers/passkey' or its corresponding type declarations.

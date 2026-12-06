@@ -1,0 +1,5 @@
+node_modules/@types/jsonwebtoken  8.5.9
+node_modules/@types/jws  3.2.11
+node_modules/jsonwebtoken  9.0.3
+node_modules/jsonwebtoken/node_modules/jws  4.0.1
+node_modules/jws  0.2.6
